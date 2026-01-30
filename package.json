@@ -38,7 +38,7 @@
     "@typescript-eslint/parser": "v6.19.1",
     "@vitest/coverage-v8": "1.2.1",
     "@vitest/ui": "^1.2.2",
-    "eslint": "9.9.1",
+    "eslint": "9.26.0",
     "eslint-config-prettier": "^8.10.0",
     "eslint-plugin-import-x": "^4.1.1",
     "eslint-plugin-jsdoc": "^39.9.1",
