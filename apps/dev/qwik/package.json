@@ -28,7 +28,7 @@
   "devDependencies": {
     "@auth/qwik": "workspace:*",
     "@builder.io/qwik": "^1.5.5",
-    "@builder.io/qwik-city": "^1.5.5",
+    "@builder.io/qwik-city": "^1.19.0",
     "@types/eslint": "^8.56.10",
     "@types/node": "^20.12.7",
     "@typescript-eslint/eslint-plugin": "^7.7.1",
