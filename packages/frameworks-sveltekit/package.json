@@ -43,7 +43,7 @@
     "@sveltejs/package": "^2.3.5",
     "@sveltejs/vite-plugin-svelte": "^3.1.2",
     "@types/set-cookie-parser": "^2.4.10",
-    "svelte": "^4.2.19",
+    "svelte": "^5.51.5",
     "svelte-check": "^4.0.4",
     "tslib": "^2.7.0",
     "typedoc": "^0.25.12",
